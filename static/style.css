@@ -1,0 +1,182 @@
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #141414;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    color: #e50914;
+    font-size: 24px;
+    font-weight: bold;
+}
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* Center container */
+.container {
+    text-align: center;
+    padding-top: 120px; /* increased from before */
+}
+
+/* Title */
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Input + Button */
+form {
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 12px;
+    width: 300px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    background: #e50914;
+    color: white;
+    font-size: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b20710;
+}
+
+/* Results grid */
+.results {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Movie card */
+.movie-card {
+    width: 180px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.08);
+}
+
+/* Poster */
+.movie-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Movie title */
+.movie-card p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Loader (keep your previous one) */
+.loader {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid red;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 30px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.hero {
+    height: 60vh;
+    background: linear-gradient(to top, #0f0f0f, rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #ccc;
+}
+.hero {
+    height: 60vh;
+    background: linear-gradient(to top, #0f0f0f, rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+}
+
+.hero-content p {
+    color: #ccc;
+}
+input {
+    padding: 15px;
+    width: 350px;
+    border-radius: 30px;
+    border: none;
+}
+button:hover {
+    background: #ff1e2d;
+    box-shadow: 0 0 15px #e50914;
+}
+.movie-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.movie-card img {
+    transition: 0.3s;
+}
+
+.movie-card:hover img {
+    transform: scale(1.1);
+}
+
+.movie-card p {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.7);
+    width: 100%;
+}

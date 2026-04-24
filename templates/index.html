@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommender</title>
+
+    <!-- Google Font (optional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="navbar">
+    <h2 class="logo">🎬 MovieFlix</h2>
+</div>
+<div class="hero">
+    <div class="hero-content">
+        <h1>Unlimited Movies, Recommendations & More</h1>
+        <p>Discover movies you'll love instantly</p>
+    </div>
+</div>
+<div class="container">
+
+    <!-- ✅ THIS goes in body -->
+    <h1>🎬 Movie Recommender</h1>
+    <p>Find movies similar to your favorite ones</p>
+
+    <form action="/recommend" method="post" onsubmit="showLoader()">
+        <input type="text" name="movie" placeholder="🔍 Search for a movie..." required>
+        <button type="submit">Recommend</button>
+    </form>
+
+    <div id="loader" class="loader" style="display:none;"></div>
+
+    {% if movie %}
+        <h2>Recommendations for "{{ movie }}":</h2>
+
+        <div class="results">
+            {% for i in range(recommendations|length) %}
+                <div class="movie-card">
+                    <img src="{{ posters[i] }}" alt="poster">
+                    <p>{{ recommendations[i] }}</p>
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+</div>
+
+<script>
+function showLoader() {
+    document.getElementById("loader").style.display = "block";
+}
+</script>
+
+</body>
+</html>
